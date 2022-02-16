@@ -11,11 +11,10 @@ Format
     }[],
     "info": {
         "id": string,
-        "isMain"?: string,
         "onyomi": string[],
         "kunyomi": string[],
         "meaning": string[]
-    }[]
+    }
 }
 ```
 
@@ -37,20 +36,11 @@ Example
             "target": "山"
         }
     ],
-    "info": [
-        {
-            "id": "山",
-            "isMain": "true",
-            "onyomi": ["サン", "セン"],
-            "kunyomi": ["ヤマ"],
-            "meaning": ["mountain"]
-        },
-        {
-            "id": "登",
-            "onyomi": ["ト", "トウ"],
-            "kunyomi": ["ノボる"],
-            "meaning": ["ascend", "climb up"]
-        }
-    ]
+    "info": {
+        "id": "山",
+        "onyomi": ["サン", "セン"],
+        "kunyomi": ["ヤマ"],
+        "meaning": ["mountain"]
+    }
 }
 ```
